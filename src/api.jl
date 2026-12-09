@@ -24,19 +24,20 @@ is modified.
   only (case- and whitespace-insensitive); see the list below.
 
 # Datasets
-- `"plantae"`: Plantae, 47,279 searchable names (default)
-- `"chordata"`: Animalia, Chordata, 8,681
-- `"insecta"`: Animalia, Insecta, 38,463
-- `"invertebrates"`: Animalia, other invertebrates, 15,925
-- `"fungi"`: Fungi, 11,601
+- `"plantae"`: Plantae, 47,290 searchable names (default)
+- `"chordata"`: Animalia, Chordata, 8,684
+- `"insecta"`: Animalia, Insecta, 38,573
+- `"invertebrates"`: Animalia, other invertebrates, 15,950
+- `"fungi"`: Fungi, 12,043
 
 All five are the 2024 Catalogue of Life China, shipped as xlsx files inside
 SP2000ChinaData.jl; everything runs offline. They share the same columns
 (Chinese name, scientific name, family, genus) and each gets its own index.
-The counts above are the names that can actually be returned: a row without a
+The counts above are the rows that can actually be returned: a row without a
 Chinese name is not searchable (the fungi catalogue has 27,807 rows but only
-11,601 distinct Chinese names), and a repeated Chinese name is kept once, first
-row wins.
+12,043 searchable names). A Chinese name carried by two scientific names is a
+homonym (龙须菜 is both a red alga and an asparagus) and both rows stay; only a
+row repeating both the Chinese and the scientific name is collapsed.
 Passing a Chinese name (e.g. `"真菌界"`) or any other spelling raises
 `未知数据集` and lists the five valid values.
 
