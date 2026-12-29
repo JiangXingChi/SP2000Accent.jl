@@ -125,4 +125,4 @@ idempotent and safe to call from several tasks.
   [SP2000ChinaData.jl](https://github.com/JiangXingChi/SP2000ChinaData.jl).
 - `src/pinyin_data.jl` is generated from [pypinyin](https://github.com/mozillazg/python-pinyin)
   (MIT) and [PinYin.jl](https://github.com/JuliaZH/PinYin.jl) (MIT).
-- The package itself is MIT licensed; see [LICENSE](LICENSE).
+- The package itself is licensed under MITNC-1.1 (MIT + No Capture); see [LICENSE](LICENSE).
